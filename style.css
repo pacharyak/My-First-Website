@@ -1,3 +1,13 @@
 .Right-Aligned {
     text-align: right;
 }
+
+.Center-Aligned {
+    text-align: center;
+}
+
+.Blue-Items {
+    color: blue;
+    background-color: blue;
+    border-color: blue;
+}
